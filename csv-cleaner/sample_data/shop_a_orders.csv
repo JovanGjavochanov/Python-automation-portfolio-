@@ -1,0 +1,7 @@
+Order ID, Customer Name ,Email,Order Date,Amount (EUR),Country
+1001,  Ana Petrovska ,ANA.P@EXAMPLE.COM,2026-03-01,"1,250.00",North Macedonia
+1002,Marko Ilievski,marko@example.com,03/02/2026,89.9,  north macedonia
+1003,Elena Stojanova,elena@example.com,2026-03-02,45,Serbia
+1002,Marko Ilievski,marko@example.com,03/02/2026,89.9,  north macedonia
+,,,,,
+1004,Ivan Georgiev,ivan@example,2026/03/04,€310.50,Bulgaria
